@@ -8,5 +8,12 @@
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
+<<<<<<< HEAD
+=======
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "url": "^0.11.4"
+>>>>>>> 58825d59a1e490bcaa5d58722b8914611714fff6
   }
 }
